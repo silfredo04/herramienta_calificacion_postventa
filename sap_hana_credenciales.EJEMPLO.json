@@ -1,0 +1,4 @@
+{
+  "prd": {"host": "SRVSAPHANA", "port": 30241, "user": "USUARIO_SOLO_LECTURA", "password": "CAMBIAR", "schema": "SAPABAP1"},
+  "qas": {"host": "10.2.3.65",  "port": 30441, "user": "USUARIO_SOLO_LECTURA", "password": "CAMBIAR", "schema": "SAPABAP1"}
+}
